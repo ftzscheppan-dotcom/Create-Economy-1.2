@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/cube_bottom_top","textures":{"top":"createeconomy:block/sales_chest_top","bottom":"createeconomy:block/sales_chest_top","side":"createeconomy:block/sales_chest_side"}}

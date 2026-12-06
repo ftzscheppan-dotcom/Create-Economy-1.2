@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/cube_bottom_top","textures":{"top":"createeconomy:block/fluid_seller_top","bottom":"createeconomy:block/fluid_seller_top","side":"createeconomy:block/fluid_seller_side"}}
